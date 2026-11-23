@@ -1,8 +1,8 @@
 {
-  "week": "2026-W47",
-  "recordedAtLocal": "2026-11-16 08:55:26",
+  "week": "2026-W48",
+  "recordedAtLocal": "2026-11-23 09:45:07",
   "timeZone": "Asia/Tokyo",
-  "workflowRunId": "43777383104",
+  "workflowRunId": "45090586273",
   "workflowRunAttempt": 1,
-  "workflowRunUrl": "https://github.com/miz77/cit-cafeteria-menu-api/actions/runs/43777383104"
+  "workflowRunUrl": "https://github.com/miz77/cit-cafeteria-menu-api/actions/runs/45090586273"
 }
